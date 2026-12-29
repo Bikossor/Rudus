@@ -29,7 +29,7 @@ export const many1 = (parser: Parser, name = "many1") =>
     if (!results.length) {
       return updateParserError(
         state,
-        `${name}: Failed to match at least once at offset ${state.offset}`,
+        `${name}: Failed to match ${parser.name} at least once at offset ${state.offset}`,
       );
     }
 
